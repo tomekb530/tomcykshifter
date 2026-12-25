@@ -1,0 +1,15 @@
+version: 1.0.0
+
+dependencies:
+  idf: '>5.0.4,!=5.1.1'
+  esp_lcd_sh8601:
+    version: '*'
+    public: true
+
+  lvgl/lvgl:
+    version: ^9
+    public: true
+
+  espressif/esp_io_expander_tca9554:
+    version: ^2.0.1
+    public: true
